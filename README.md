@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/N-DHARSHINI-2005/leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [1472-design-browser-history](https://github.com/N-DHARSHINI-2005/leetcode/tree/main/1472-design-browser-history/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -12,6 +13,7 @@
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1472-design-browser-history](https://github.com/N-DHARSHINI-2005/leetcode/tree/main/1472-design-browser-history/) | Medium |
 | [1603-design-parking-system](https://github.com/N-DHARSHINI-2005/leetcode/tree/main/1603-design-parking-system/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -21,4 +23,20 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1603-design-parking-system](https://github.com/N-DHARSHINI-2005/leetcode/tree/main/1603-design-parking-system/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/N-DHARSHINI-2005/leetcode/tree/main/1472-design-browser-history/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/N-DHARSHINI-2005/leetcode/tree/main/1472-design-browser-history/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/N-DHARSHINI-2005/leetcode/tree/main/1472-design-browser-history/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/N-DHARSHINI-2005/leetcode/tree/main/1472-design-browser-history/) | Medium |
 <!---LeetCode Topics End-->
